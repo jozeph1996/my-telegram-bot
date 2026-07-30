@@ -1,0 +1,39 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+build/
+dist/
+.eggs/
+*.egg-info/
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+.cache
+instance/
+.webassets-cache
+.pyre/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Render
+render.yaml
+
