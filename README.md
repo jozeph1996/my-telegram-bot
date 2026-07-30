@@ -6,7 +6,7 @@
 - `app.py` — основной код (Flask + aiogram polling)
 - `requirements.txt` — зависимости (запинены версии, в т.ч. `aiohttp==3.8.5`)
 - `render.yaml` — конфигурация для Render (buildCommand обновляет pip/wheel/setuptools перед установкой)
-- `runtime.txt` — версия Python: `python-3.10`
+- `runtime.txt` — версия Python: `python-3.11.x`
 - `.env.example` — шаблон переменных окружения
 
 Быстрый старт (локально):
